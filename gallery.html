@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Gaint Pro Software Technologies Pvt Ltd</title>
+  <meta name="description" content="Official photo gallery of Gaint Pro Software Technologies Pvt Ltd - corporate presentations, team workshops, and workplace milestones.">
+
+  <!-- Google Fonts: Editorial Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Libraries: Three.js & GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- Full-Screen Interactive WebGL Canvas (Liquid Wave Shader) -->
+  <canvas id="webgl-bg-canvas"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- Proper Sticky Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          
+          <!-- Official Company Logo -->
+          <a href="index.html" class="brand-logo-link">
+            <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies" class="brand-navbar-logo">
+          </a>
+
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+            <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          </ul>
+
+          <div class="header-actions">
+            <a href="tel:+917842244867" class="btn-tech btn-tech-outline" style="padding: 9px 18px;">
+              <span>Call Us</span>
+            </a>
+            <a href="contact.html" class="btn-tech btn-tech-primary" style="padding: 9px 20px;">
+              <span>Enquire Now</span>
+              <span>&rarr;</span>
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">&#9776;</button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero-at">
+      <div class="container">
+        <div class="tag-cyan" style="margin-bottom: 16px;">Dream It, Wish It, Do It</div>
+        <h1 class="page-hero-title">Official Gallery</h1>
+        <p class="page-hero-desc">
+          Moments that capture engineering culture, team workshops, and collaborative milestones at Gaint Pro Software Technologies.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="services-section interactive-layer">
+      <div class="container">
+        
+        <div class="section-label-bar">
+          <div class="tag-cyan">Workplace & Culture</div>
+          <div class="tag-dim">Moments at Gaint Pro</div>
+        </div>
+
+        <!-- Official Brand Identity Showcase -->
+        <div style="position: relative; border: 1px solid rgba(0, 210, 255, 0.3); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 48px; background: rgba(5, 8, 17, 0.85); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(0, 210, 255, 0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 24px;">
+          <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies Official Brand Identity" style="max-height: 200px; width: auto; max-width: 100%; object-fit: contain; display: block; mix-blend-mode: screen;">
+          <div style="width: 100%; padding: 16px 24px; background: rgba(10, 16, 32, 0.95); border-top: 1px solid var(--line-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 24px; border-radius: 4px;">
+            <div>
+              <strong style="font-size: 1.1rem; color: #FFF; display: block; margin-bottom: 4px;">Official Brand Identity • Gaint Pro Software Technologies Pvt Ltd</strong>
+              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">Corporate Office • Hafeezpet, Hyderabad, Telangana</span>
+            </div>
+            <a href="contact.html" class="btn-tech btn-tech-outline" style="padding: 8px 18px; font-size: 0.78rem;">
+              <span>Connect With Team</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Real Office Team Photo (with Company Logo on Wall) -->
+        <div style="position: relative; border: 1px solid var(--line-color); border-radius: var(--radius-sm); overflow: hidden; margin-bottom: 48px; box-shadow: 0 20px 45px rgba(0,0,0,0.7);">
+          <img src="assets/team-banner.webp" alt="Gaint Pro Engineering Team with Company Logo on Wall" style="width: 100%; height: auto; display: block;">
+          <div style="padding: 16px 24px; background: rgba(5, 8, 17, 0.95); border-top: 1px solid var(--line-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+            <div>
+              <strong style="font-size: 1.05rem; color: #FFF; display: block; margin-bottom: 4px;">Gaint Pro Engineering Team & Executive Leadership</strong>
+              <span style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-dim);">Corporate Headquarters • Hafeezpet, Hyderabad, Telangana</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Culture & Milestone Snapshots -->
+        <div class="gallery-at-grid">
+          
+          <div class="gallery-at-item">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div style="background: rgba(27, 59, 182, 0.15); border: 1px solid var(--line-color); height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; text-align: center; margin-bottom: 14px;">
+              <div class="tag-cyan" style="margin-bottom: 8px;">Milestone 01</div>
+              <strong style="color: #FFF; font-size: 1.1rem;">Celebration & Team Events</strong>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 6px;">Recognizing delivery achievements and product milestones.</p>
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim);">
+              MILESTONE REVIEW • HAFEEZPET HQ
+            </div>
+          </div>
+
+          <div class="gallery-at-item">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div style="background: rgba(5, 150, 105, 0.15); border: 1px solid var(--line-color); height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; text-align: center; margin-bottom: 14px;">
+              <div class="tag-cyan" style="margin-bottom: 8px; color: var(--accent-emerald);">Milestone 02</div>
+              <strong style="color: #FFF; font-size: 1.1rem;">Interactive Tech Workshops</strong>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 6px;">Continuous skills coaching in Cloud, AI, and Cybersecurity.</p>
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim);">
+              KNOWLEDGE TRANSFER • CONFERENCE HALL
+            </div>
+          </div>
+
+          <div class="gallery-at-item">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div style="background: rgba(139, 92, 246, 0.15); border: 1px solid var(--line-color); height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 24px; text-align: center; margin-bottom: 14px;">
+              <div class="tag-cyan" style="margin-bottom: 8px; color: var(--accent-violet);">Milestone 03</div>
+              <strong style="color: #FFF; font-size: 1.1rem;">Sprint Planning & Strategy</strong>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 6px;">Agile sprints and architecture design reviews.</p>
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim);">
+              ARCHITECTURE BOARD • SPRINT ROOM
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner-flex">
+          <div>
+            &copy; GAINT PRO SOFTWARE TECHNOLOGIES PVT LTD. ALL RIGHTS RESERVED.
+          </div>
+          <div>
+            17.4933° N, 78.3375° E • HAFEEZPET, TELANGANA, INDIA
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

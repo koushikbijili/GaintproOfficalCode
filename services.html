@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | Gaint Pro Software Technologies Pvt Ltd</title>
+  <meta name="description" content="Explore Gaint Pro's core services: Specialized Software, CyberSecurity, AI-ChatBot and AI-Development, Enterprise Application Development, and IT Staffing.">
+
+  <!-- Google Fonts: Editorial Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Libraries: Three.js & GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- Full-Screen Interactive WebGL Canvas (Liquid Wave Shader) -->
+  <canvas id="webgl-bg-canvas"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- Proper Sticky Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          
+          <!-- Official Company Logo -->
+          <a href="index.html" class="brand-logo-link">
+            <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies" class="brand-navbar-logo">
+          </a>
+
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="services.html" class="nav-link active">Services</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          </ul>
+
+          <div class="header-actions">
+            <a href="tel:+917842244867" class="btn-tech btn-tech-outline" style="padding: 9px 18px;">
+              <span>Call Us</span>
+            </a>
+            <a href="contact.html" class="btn-tech btn-tech-primary" style="padding: 9px 20px;">
+              <span>Enquire Now</span>
+              <span>&rarr;</span>
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">&#9776;</button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero-at">
+      <div class="container">
+        <div class="tag-cyan" style="margin-bottom: 16px;">Dream It, Wish It, Do It</div>
+        <h1 class="page-hero-title">Our Services For Clients</h1>
+        <p class="page-hero-desc">
+          Every product that we develop is engineered to meet our clients' exact operational requirements, combining digital creation, cybersecurity, and artificial intelligence.
+        </p>
+      </div>
+    </section>
+
+    <!-- In-Depth Services Detailing Section -->
+    <section class="services-section interactive-layer">
+      <div class="container">
+        
+        <!-- Service 01: Specialized Software -->
+        <div class="service-feature-card" id="specialized-software">
+          <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+          <div>
+            <div class="tag-cyan" style="margin-bottom: 12px;">Service 01</div>
+            <h2 style="font-size: 2.2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 18px; color: var(--accent-cyan);">
+              Specialized Software
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">
+              Tailored solutions designed for niche industry needs, offering advanced features, automation, and precision workflows. Built with domain-specific intelligence to streamline complex processes, ensure compliance, and boost operational efficiency.
+            </p>
+            <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7; margin-bottom: 24px;">
+              Delivers reliable performance with intuitive interfaces, seamless integration into legacy infrastructures, and scalable architectures designed to expand alongside growing enterprise demands.
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;">
+              <span class="spec-tag">NICHE DOMAIN INTELLIGENCE</span>
+              <span class="spec-tag">WORKFLOW AUTOMATION</span>
+              <span class="spec-tag">COMPLIANCE PROTOCOLS</span>
+              <span class="spec-tag">LEGACY SYSTEM INTEGRATION</span>
+            </div>
+
+            <a href="contact.html?service=specialized-software" class="btn-tech btn-tech-primary">
+              <span>Transmit Specifications</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+
+          <div>
+            <img src="assets/service-software.webp" alt="Specialized Software Engineering" class="service-feature-img">
+          </div>
+        </div>
+
+        <!-- Service 02: CyberSecurity -->
+        <div class="service-feature-card" id="cybersecurity">
+          <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+          <div>
+            <div class="tag-cyan" style="margin-bottom: 12px; color: var(--accent-emerald);">Service 02</div>
+            <h2 style="font-size: 2.2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 18px; color: var(--accent-emerald);">
+              CyberSecurity & Defense Solutions
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">
+              Cybersecurity is the practice of protecting systems, networks, and data from digital attacks, theft, and damage. It involves essential competencies like ethical hacking, network defense, incident response, and risk management to keep information safe in an increasingly connected world.
+            </p>
+            <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7; margin-bottom: 24px;">
+              We also provide specialized professional career training tracks in Penetration Testing, Cloud Security, Security Operations Center (SOC) Analysis, and Bug Bounty Hunting.
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;">
+              <span class="spec-tag">PENETRATION TESTING</span>
+              <span class="spec-tag">ETHICAL HACKING</span>
+              <span class="spec-tag">SOC AUDITING</span>
+              <span class="spec-tag">ZERO TRUST DEFENSE</span>
+              <span class="spec-tag">CAREER COACHING</span>
+            </div>
+
+            <a href="contact.html?service=cybersecurity" class="btn-tech btn-tech-primary" style="background: var(--accent-emerald); border-color: var(--accent-emerald);">
+              <span>Enquire About CyberSecurity</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+
+          <div>
+            <img src="assets/service-cyber.webp" alt="Cybersecurity Protection & Defense" class="service-feature-img">
+          </div>
+        </div>
+
+        <!-- Service 03: AI-ChatBot & AI-Development -->
+        <div class="service-feature-card" id="ai-development">
+          <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+          <div>
+            <div class="tag-cyan" style="margin-bottom: 12px; color: var(--accent-violet);">Service 03</div>
+            <h2 style="font-size: 2.2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 18px; color: var(--accent-violet);">
+              AI-ChatBot & AI-Development
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">
+              AI Chatbots are intelligent conversational agents powered by artificial intelligence that understand natural language, answer user queries, and provide 24/7 assistance like a smart virtual helper.
+            </p>
+            <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7; margin-bottom: 24px;">
+              AI development focuses on designing, training, and deploying Machine Learning Models and Large Language Models (LLMs) using data and advanced algorithms to solve real-world problems. Together, they enable businesses to automate customer support, enhance user experience, and build intelligent applications across healthcare, education, e-commerce, and finance.
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;">
+              <span class="spec-tag">NATURAL LANGUAGE PROCESSING</span>
+              <span class="spec-tag">LLM FINE-TUNING</span>
+              <span class="spec-tag">24/7 CONVERSATIONAL BOTS</span>
+              <span class="spec-tag">MULTI-MODAL INTELLIGENCE</span>
+            </div>
+
+            <a href="contact.html?service=ai-development" class="btn-tech btn-tech-primary" style="background: var(--accent-violet); border-color: var(--accent-violet);">
+              <span>Initiate AI Architecture Review</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+
+          <div>
+            <img src="assets/service-ai.webp" alt="Artificial Intelligence and Conversational Bots" class="service-feature-img">
+          </div>
+        </div>
+
+        <!-- Service 04: Enterprise Application Development -->
+        <div class="service-feature-card" id="enterprise-apps">
+          <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+          <div>
+            <div class="tag-cyan" style="margin-bottom: 12px; color: var(--accent-amber);">Service 04</div>
+            <h2 style="font-size: 2.2rem; font-weight: 800; text-transform: uppercase; margin-bottom: 18px; color: var(--accent-amber);">
+              Enterprise Applications
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 16px;">
+              Enterprise Application Development is the process of designing, building, and maintaining large-scale, robust, and secure software solutions that support critical business operations, complex workflows, and data management.
+            </p>
+            <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7; margin-bottom: 24px;">
+              Seamlessly integrated with existing enterprise systems such as ERP, CRM, databases, and cloud platforms while ensuring high performance and regulatory compliance. We leverage modern technologies like microservices architecture, cloud computing, and DevOps practices.
+            </p>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;">
+              <span class="spec-tag">CUSTOM ERP & CRM</span>
+              <span class="spec-tag">MICROSERVICES ARCHITECTURE</span>
+              <span class="spec-tag">CLOUD DEVOPS AUTOMATION</span>
+              <span class="spec-tag">HIGH-CONCURRENCY PIPELINES</span>
+            </div>
+
+            <a href="contact.html?service=enterprise-applications" class="btn-tech btn-tech-primary" style="background: var(--accent-amber); border-color: var(--accent-amber);">
+              <span>Consult an Enterprise Architect</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+
+          <div style="background: rgba(13, 20, 38, 0.8); border: 1px solid var(--line-color); padding: 36px; height: 320px; display: flex; flex-direction: column; justify-content: center;">
+            <div class="tag-cyan" style="margin-bottom: 12px;">Infrastructure Stack</div>
+            <div style="font-family: var(--font-mono); font-size: 0.9rem; color: #CBD5E1; line-height: 2;">
+              &bull; High-Availability Microservices<br>
+              &bull; AWS & Azure Multi-Region Cloud<br>
+              &bull; Automated CI/CD Deployment Pipelines<br>
+              &bull; Zero-Downtime Migration Architecture
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Technical Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner-flex">
+        <div>
+          &copy; GAINT PRO SOFTWARE TECHNOLOGIES PVT LTD. ALL RIGHTS RESERVED.
+        </div>
+        <div>
+          17.4933° N, 78.3375° E • HAFEEZPET, TELANGANA, INDIA
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

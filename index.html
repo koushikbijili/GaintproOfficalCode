@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaint Pro Software Technologies Pvt Ltd | Engineering That Reimagines Tomorrow</title>
+  <meta name="description" content="Gaint Pro Software Technologies Pvt Ltd - Specialized Software, Cybersecurity, AI-Chatbot & AI-Development, and Enterprise Application Development based in Hafeezpet, Hyderabad.">
+
+  <!-- Google Fonts: Editorial Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Libraries: Three.js & GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- Full-Screen Interactive WebGL Canvas (Liquid Wave Shader) -->
+  <canvas id="webgl-bg-canvas"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- Proper Sticky Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          
+          <!-- Official Company Logo -->
+          <a href="index.html" class="brand-logo-link">
+            <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies" class="brand-navbar-logo">
+          </a>
+
+          <!-- Sticky Navigation Links -->
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          </ul>
+
+          <div class="header-actions">
+            <a href="tel:+917842244867" class="btn-tech btn-tech-outline" style="padding: 9px 18px;">
+              <span>Call Us</span>
+            </a>
+            <a href="contact.html" class="btn-tech btn-tech-primary" style="padding: 9px 20px;">
+              <span>Enquire Now</span>
+              <span>&rarr;</span>
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">&#9776;</button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Home Hero Section (Active Theory Style Editorial Power) -->
+    <section class="hero-viewport" id="home">
+      <div class="container">
+        
+        <div class="hero-meta-bar">
+          <div class="tag-cyan">Digital Creation & Cybersecurity Ecosystem</div>
+          <div class="tag-dim">Hafeezpet, Hyderabad, India • Dream It, Wish It, Do It</div>
+        </div>
+
+        <h1 class="hero-massive-title">
+          Engineering That<br>
+          <span class="cyan-glitch">Reimagines Tomorrow</span>
+        </h1>
+
+        <div class="hero-grid-split interactive-layer">
+          <p class="hero-manifesto">
+            If you have ideas, share them with us and get your business into the real world. A unified digital ecosystem combining cybersecurity to protect assets, software engineering to build standalone programs, AI chatbots for conversational intelligence, and enterprise applications.
+          </p>
+
+          <div class="hero-action-cluster">
+            <a href="services.html" class="btn-tech btn-tech-primary" style="padding: 14px 28px; font-size: 0.88rem;">
+              <span>Explore Services</span>
+              <span>&rarr;</span>
+            </a>
+            <a href="contact.html" class="btn-tech btn-tech-outline" style="padding: 14px 28px; font-size: 0.88rem;">
+              <span>Transmit Inquiry</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Collaboration Brands Matrix (Official Vector SVGs) -->
+    <section class="brands-matrix-section interactive-layer">
+      <div class="container">
+        <div class="matrix-header">
+          <div class="tag-cyan">Our Collaboration Brands</div>
+          <div class="tag-dim">We are home to products of all well-known brands</div>
+        </div>
+
+        <div class="brands-svg-grid">
+          
+          <!-- IBM -->
+          <div class="brand-svg-card" title="IBM">
+            <svg viewBox="0 0 120 48" fill="#006699">
+              <rect x="10" y="8" width="100" height="4" fill="#006699"/>
+              <rect x="10" y="14" width="100" height="4" fill="#006699"/>
+              <rect x="10" y="20" width="100" height="4" fill="#006699"/>
+              <rect x="10" y="26" width="100" height="4" fill="#006699"/>
+              <rect x="10" y="32" width="100" height="4" fill="#006699"/>
+              <rect x="10" y="38" width="100" height="4" fill="#006699"/>
+              <text x="60" y="34" font-family="'JetBrains Mono', sans-serif" font-weight="900" font-size="28" fill="#FFF" text-anchor="middle" letter-spacing="4">IBM</text>
+            </svg>
+          </div>
+
+          <!-- Zoom -->
+          <div class="brand-svg-card" title="Zoom">
+            <svg viewBox="0 0 120 40">
+              <text x="60" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="24" fill="#2D8CFF" text-anchor="middle" letter-spacing="2">zoom</text>
+            </svg>
+          </div>
+
+          <!-- SAP -->
+          <div class="brand-svg-card" title="SAP">
+            <svg viewBox="0 0 120 44">
+              <path d="M 15 6 L 85 6 L 105 38 L 15 38 Z" fill="#0070F2"/>
+              <text x="56" y="31" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="22" fill="#FFF" text-anchor="middle" letter-spacing="2">SAP</text>
+            </svg>
+          </div>
+
+          <!-- Oracle -->
+          <div class="brand-svg-card" title="Oracle">
+            <svg viewBox="0 0 130 40">
+              <text x="65" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="20" fill="#F80000" text-anchor="middle" letter-spacing="4">ORACLE</text>
+            </svg>
+          </div>
+
+          <!-- Android -->
+          <div class="brand-svg-card" title="Android">
+            <svg viewBox="0 0 130 40">
+              <circle cx="28" cy="20" r="10" fill="#3DDC84"/>
+              <text x="75" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="18" fill="#3DDC84">android</text>
+            </svg>
+          </div>
+
+          <!-- Google -->
+          <div class="brand-svg-card" title="Google">
+            <svg viewBox="0 0 120 40">
+              <text x="18" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="24" fill="#4285F4">G</text>
+              <text x="36" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="24" fill="#EA4335">o</text>
+              <text x="52" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="24" fill="#FBBC05">o</text>
+              <text x="68" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="24" fill="#4285F4">g</text>
+              <text x="83" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="24" fill="#34A853">l</text>
+              <text x="92" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="24" fill="#EA4335">e</text>
+            </svg>
+          </div>
+
+          <!-- NVIDIA -->
+          <div class="brand-svg-card" title="NVIDIA">
+            <svg viewBox="0 0 130 40">
+              <path d="M 20 8 Q 32 20 20 32 Q 28 20 20 8" stroke="#76B900" stroke-width="4" fill="none"/>
+              <text x="75" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="19" fill="#FFF" letter-spacing="1">NVIDIA</text>
+            </svg>
+          </div>
+
+          <!-- Intel -->
+          <div class="brand-svg-card" title="Intel">
+            <svg viewBox="0 0 120 40">
+              <text x="60" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="23" fill="#0071C5" text-anchor="middle" letter-spacing="2">intel</text>
+            </svg>
+          </div>
+
+          <!-- Adobe -->
+          <div class="brand-svg-card" title="Adobe">
+            <svg viewBox="0 0 120 40">
+              <rect x="18" y="8" width="24" height="24" fill="#FF0000"/>
+              <polygon points="24,28 30,12 36,28 33,28 30,19 27,28" fill="#FFF"/>
+              <text x="74" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="19" fill="#FFF">Adobe</text>
+            </svg>
+          </div>
+
+          <!-- Microsoft Partner -->
+          <div class="brand-svg-card" title="Microsoft">
+            <svg viewBox="0 0 130 40">
+              <rect x="14" y="10" width="8" height="8" fill="#F25022"/>
+              <rect x="24" y="10" width="8" height="8" fill="#7FBA00"/>
+              <rect x="14" y="20" width="8" height="8" fill="#00A4EF"/>
+              <rect x="24" y="20" width="8" height="8" fill="#FFB900"/>
+              <text x="76" y="26" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="16" fill="#FFF">Microsoft</text>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Interactive Showcase (Active Theory Hover Morphing) -->
+    <section class="services-section interactive-layer" id="services">
+      <div class="container">
+        
+        <div class="section-label-bar">
+          <div class="tag-cyan">Capabilities Matrix</div>
+          <div class="tag-dim">Hover rows to reconfigure 3D WebGL engine</div>
+        </div>
+
+        <div class="services-list">
+          
+          <!-- Row 01: Specialized Software -->
+          <div class="service-row" data-service-index="0">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="service-row-header">
+              <span class="service-index">01</span>
+              <h2 class="service-name">Specialized Software</h2>
+              <div class="service-spec-tags">
+                <span class="spec-tag">NICHE LOGIC</span>
+                <span class="spec-tag">AUTOMATION</span>
+                <span class="spec-tag">COMPLIANCE</span>
+              </div>
+              <div class="service-expand-icon">&rarr;</div>
+            </div>
+            <div class="service-expanded-content">
+              <p class="service-deep-desc">
+                Tailored solutions designed for niche industry needs, offering advanced features, automation, and precision workflows. Built with domain-specific intelligence to streamline complex processes, ensure regulatory compliance, and boost operational efficiency.
+              </p>
+              <div style="margin-top: 18px;">
+                <a href="services.html#specialized-software" class="btn-tech btn-tech-outline" style="padding: 8px 18px; font-size: 0.78rem;">
+                  <span>Explore Detailing</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 02: CyberSecurity -->
+          <div class="service-row" data-service-index="1">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="service-row-header">
+              <span class="service-index">02</span>
+              <h2 class="service-name">CyberSecurity</h2>
+              <div class="service-spec-tags">
+                <span class="spec-tag">ETHICAL HACKING</span>
+                <span class="spec-tag">PEN-TESTING</span>
+                <span class="spec-tag">SOC ANALYSIS</span>
+              </div>
+              <div class="service-expand-icon">&rarr;</div>
+            </div>
+            <div class="service-expanded-content">
+              <p class="service-deep-desc">
+                The practice of protecting systems, networks, and data from digital attacks, theft, and damage. It involves skills like ethical hacking, network defense, incident response, and risk management to keep information safe. We also provide specialized career coaching in Penetration Testing and SOC Analysis.
+              </p>
+              <div style="margin-top: 18px;">
+                <a href="services.html#cybersecurity" class="btn-tech btn-tech-outline" style="padding: 8px 18px; font-size: 0.78rem;">
+                  <span>Explore Detailing</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 03: AI-ChatBot & AI-Development -->
+          <div class="service-row" data-service-index="2">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="service-row-header">
+              <span class="service-index">03</span>
+              <h2 class="service-name">AI-ChatBot & AI-Development</h2>
+              <div class="service-spec-tags">
+                <span class="spec-tag">LLM ENGINEERING</span>
+                <span class="spec-tag">NLP CHATBOTS</span>
+                <span class="spec-tag">24/7 AGENTS</span>
+              </div>
+              <div class="service-expand-icon">&rarr;</div>
+            </div>
+            <div class="service-expanded-content">
+              <p class="service-deep-desc">
+                AI Chatbots are intelligent conversational agents powered by artificial intelligence that understand natural language, answer user queries, and provide 24/7 assistance like a smart virtual helper. AI development focuses on designing, training, and deploying Machine Learning Models and Large Language Models (LLMs) to automate support and power enterprise workflows.
+              </p>
+              <div style="margin-top: 18px;">
+                <a href="services.html#ai-development" class="btn-tech btn-tech-outline" style="padding: 8px 18px; font-size: 0.78rem;">
+                  <span>Explore Detailing</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Row 04: Enterprise Applications -->
+          <div class="service-row" data-service-index="3">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="service-row-header">
+              <span class="service-index">04</span>
+              <h2 class="service-name">Enterprise Applications</h2>
+              <div class="service-spec-tags">
+                <span class="spec-tag">ERP / CRM</span>
+                <span class="spec-tag">MICROSERVICES</span>
+                <span class="spec-tag">CLOUD DEVOPS</span>
+              </div>
+              <div class="service-expand-icon">&rarr;</div>
+            </div>
+            <div class="service-expanded-content">
+              <p class="service-deep-desc">
+                Designing, building, and maintaining large-scale, robust, and secure software solutions that support critical business operations, complex workflows, and data management. Seamlessly integrated with ERP, CRM, databases, and cloud platforms using microservices, cloud computing, and DevOps practices.
+              </p>
+              <div style="margin-top: 18px;">
+                <a href="services.html#enterprise-apps" class="btn-tech btn-tech-outline" style="padding: 8px 18px; font-size: 0.78rem;">
+                  <span>Explore Detailing</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Company Dossier & Workplace Preview -->
+    <section class="services-section interactive-layer" style="padding-top: 0;">
+      <div class="container">
+        
+        <div class="section-label-bar">
+          <div class="tag-cyan">Company Dossier</div>
+          <div class="tag-dim">Gaint Pro Software Technologies Pvt Ltd</div>
+        </div>
+
+        <div class="about-dossier-grid">
+          <div>
+            <h3 style="font-size: 2.2rem; font-weight: 800; line-height: 1.15; margin-bottom: 20px; text-transform: uppercase;">
+              A One-Stop Ecosystem for Digital Creation & Defense
+            </h3>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 24px;">
+              We, <strong>Gaint Pro Software Technologies Pvt Ltd</strong>, provide cost-effective solutions with uncompromising service level standards. Renowned for delivering end-to-end software development, quality assurance, and support solutions, accompanied by reliable digital marketing and high-performance web engineering.
+            </p>
+            <div class="tag-cyan" style="font-size: 0.9rem; margin-bottom: 28px;">Tagline: Dream It, Wish It, Do It</div>
+
+            <div class="metrics-box-grid">
+              <div>
+                <div class="metric-big-num">4.8★</div>
+                <div class="metric-sub-label">Justdial Verified Rating</div>
+              </div>
+              <div>
+                <div class="metric-big-num">100%</div>
+                <div class="metric-sub-label">Tailored Workflows</div>
+              </div>
+              <div>
+                <div class="metric-big-num">E2E</div>
+                <div class="metric-sub-label">Full QA & Code Lifecycle</div>
+              </div>
+              <div>
+                <div class="metric-big-num">24/7</div>
+                <div class="metric-sub-label">Support Standards</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <!-- Official Company Brand Identity -->
+            <div style="position: relative; border: 1px solid rgba(0, 210, 255, 0.3); border-radius: var(--radius-md); overflow: hidden; background: rgba(5, 8, 17, 0.85); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(0, 210, 255, 0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 28px;">
+              <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies Official Brand Identity" style="max-width: 100%; height: auto; max-height: 220px; object-fit: contain; display: block; mix-blend-mode: screen;">
+              <div style="width: 100%; padding: 14px 18px; background: rgba(10, 16, 32, 0.95); border-top: 1px solid var(--line-color); font-family: var(--font-mono); font-size: 0.78rem; color: #CBD5E1; text-align: center; border-radius: 4px; margin-top: 24px;">
+                Official Identity • Gaint Pro Software Technologies Pvt Ltd
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Verified Client Reviews (Justdial) -->
+    <section class="services-section interactive-layer" id="testimonials" style="padding-top: 0;">
+      <div class="container">
+        
+        <div class="section-label-bar">
+          <div class="tag-cyan">Verified Client Reviews</div>
+          <div class="tag-dim">Justdial Rating: 4.8 / 5.0 Overall Client Satisfaction</div>
+        </div>
+
+        <div class="reviews-grid-at">
+          <div class="review-card-at">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="tag-cyan" style="margin-bottom: 14px;">Verified Review 01</div>
+            <p class="review-quote-text">"They have been developing a mobile app for my events. Great work! Nice team!"</p>
+            <div style="border-top: 1px solid var(--line-color); padding-top: 14px; display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.82rem;">
+              <strong>MAYANK JAIN</strong>
+              <span style="color: var(--text-dim);">MOBILE DEV</span>
+            </div>
+          </div>
+
+          <div class="review-card-at">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="tag-cyan" style="margin-bottom: 14px;">Verified Review 02</div>
+            <p class="review-quote-text">"Their services are beyond words! Never seen someone so quick, efficient and perfect."</p>
+            <div style="border-top: 1px solid var(--line-color); padding-top: 14px; display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.82rem;">
+              <strong>ASHOK VERMA</strong>
+              <span style="color: var(--text-dim);">ENTERPRISE</span>
+            </div>
+          </div>
+
+          <div class="review-card-at">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="tag-cyan" style="margin-bottom: 14px;">Verified Review 03</div>
+            <p class="review-quote-text">"Excellent organisation. Have been trusting them for a while now. Very impressed."</p>
+            <div style="border-top: 1px solid var(--line-color); padding-top: 14px; display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 0.82rem;">
+              <strong>NEHA MISHRA</strong>
+              <span style="color: var(--text-dim);">CONSULTING</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Terminal Inquiry Portal (Contact Section) -->
+    <section class="services-section interactive-layer" id="contact" style="padding-top: 0;">
+      <div class="container">
+        
+        <div class="section-label-bar">
+          <div class="tag-cyan">Transmission Portal</div>
+          <div class="tag-dim">Dispatch Project Specifications</div>
+        </div>
+
+        <div class="terminal-card-wrap">
+          <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+          <span class="plus-mark plus-bl">+</span><span class="plus-mark plus-br">+</span>
+
+          <div class="terminal-split">
+            <div>
+              <div class="tag-cyan" style="margin-bottom: 12px;">Headquarters Coordinates</div>
+              <h3 style="font-size: 1.8rem; font-weight: 800; margin-bottom: 24px; text-transform: uppercase;">
+                Hafeezpet, Hyderabad
+              </h3>
+              
+              <div style="font-family: var(--font-mono); font-size: 0.85rem; color: #CBD5E1; line-height: 1.7; margin-bottom: 32px;">
+                H.NO. 3, 1st Floor, 570/C/A,<br>
+                Subash Chandrabose Nagar, Mathrusri Nagar,<br>
+                New Hafeezpet, Serilingampally, Hyderabad,<br>
+                Telangana - 500049, India
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 14px; font-family: var(--font-mono); font-size: 0.85rem;">
+                <div>TELEPHONY: <a href="tel:+917842244867" style="color: var(--accent-cyan); text-decoration: none; font-weight: 700;">+91-7842244867</a></div>
+                <div>TRANSMISSION: <a href="mailto:info@gaintpro.in" style="color: var(--accent-cyan); text-decoration: none; font-weight: 700;">info@gaintpro.in</a></div>
+                <div style="color: var(--text-dim);">HOURS: MON - SAT [09:00 - 21:30 IST]</div>
+              </div>
+            </div>
+
+            <div>
+              <form id="terminal-inquiry-form">
+                <div class="term-field-group">
+                  <label class="term-label" for="term-name">Full Name *</label>
+                  <input type="text" id="term-name" class="term-input" placeholder="e.g. Rahul Sharma" required>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                  <div class="term-field-group">
+                    <label class="term-label" for="term-phone">Telephone Number *</label>
+                    <input type="tel" id="term-phone" class="term-input" placeholder="+91 98765 43210" required>
+                  </div>
+                  <div class="term-field-group">
+                    <label class="term-label" for="term-email">Email Address</label>
+                    <input type="email" id="term-email" class="term-input" placeholder="rahul@enterprise.com">
+                  </div>
+                </div>
+
+                <div class="term-field-group">
+                  <label class="term-label" for="term-service">System Specification</label>
+                  <select id="term-service" class="term-select">
+                    <option value="Specialized Software">01 / Specialized Software (Niche Workflows)</option>
+                    <option value="CyberSecurity">02 / CyberSecurity & Threat Defense</option>
+                    <option value="AI-ChatBot and AI-Development">03 / AI-ChatBot & AI-Development</option>
+                    <option value="Enterprise Application Development">04 / Enterprise Applications (ERP/CRM)</option>
+                    <option value="IT Staffing & Placement">05 / IT Staffing & Career Placement</option>
+                  </select>
+                </div>
+
+                <div class="term-field-group">
+                  <label class="term-label" for="term-msg">Project Requirements / Message *</label>
+                  <textarea id="term-msg" rows="4" class="term-textarea" placeholder="Enter system requirements or consultation overview..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-tech btn-tech-primary" style="width: 100%; justify-content: center; padding: 14px;">
+                  <span>[ Dispatch Transmission ]</span>
+                  <span>&rarr;</span>
+                </button>
+              </form>
+
+              <div id="terminal-success-msg" style="display: none; margin-top: 16px; padding: 14px; background: rgba(0, 210, 255, 0.1); border: 1px solid var(--accent-cyan); font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-cyan);">
+                &gt; Transmission Acknowledged. Our engineering team will contact you shortly.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner-flex">
+          <div>
+            &copy; GAINT PRO SOFTWARE TECHNOLOGIES PVT LTD. ALL RIGHTS RESERVED.
+          </div>
+          <div>
+            17.4933° N, 78.3375° E • HAFEEZPET, TELANGANA, INDIA
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

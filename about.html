@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Gaint Pro Software Technologies Pvt Ltd</title>
+  <meta name="description" content="Learn about Gaint Pro Software Technologies Pvt Ltd - our mission, software development expertise, quality assurance standards, and team.">
+
+  <!-- Google Fonts: Editorial Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Libraries: Three.js & GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- Full-Screen Interactive WebGL Canvas (Liquid Wave Shader) -->
+  <canvas id="webgl-bg-canvas"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- Proper Sticky Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          
+          <!-- Official Company Logo -->
+          <a href="index.html" class="brand-logo-link">
+            <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies" class="brand-navbar-logo">
+          </a>
+
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link active">About Us</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+          </ul>
+
+          <div class="header-actions">
+            <a href="tel:+917842244867" class="btn-tech btn-tech-outline" style="padding: 9px 18px;">
+              <span>Call Us</span>
+            </a>
+            <a href="contact.html" class="btn-tech btn-tech-primary" style="padding: 9px 20px;">
+              <span>Enquire Now</span>
+              <span>&rarr;</span>
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">&#9776;</button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero-at">
+      <div class="container">
+        <div class="tag-cyan" style="margin-bottom: 16px;">Dream It, Wish It, Do It</div>
+        <h1 class="page-hero-title">About Gaint Pro Software Technologies</h1>
+        <p class="page-hero-desc">
+          Engineering that reimagines tomorrow. A unified ecosystem for digital creation, cybersecurity defense, and artificial intelligence solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- Detailed Company Story & Team Photo Section -->
+    <section class="services-section interactive-layer">
+      <div class="container">
+        
+        <div class="about-dossier-grid">
+          <div>
+            <div class="tag-cyan" style="margin-bottom: 12px;">Our Heritage & Mission</div>
+            <h2 style="font-size: 2.2rem; font-weight: 800; line-height: 1.2; margin-bottom: 24px; text-transform: uppercase;">
+              A One-Stop Solution for All Your Digital Communication Needs
+            </h2>
+
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 20px;">
+              We, <strong>Gaint Pro Software Technologies Pvt Ltd</strong>, are a one-stop solution for all your digital communication needs. Our services are cost-effective with high service level standards.
+            </p>
+
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 20px;">
+              We are known to deliver end-to-end software development, quality assurance, and support solutions to our clients, providing the most reliable & effective digital marketing services. Our team of expert designers and software engineers have passionately created countless engaging and profitable systems for businesses.
+            </p>
+
+            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 32px;">
+              Our primary development ecosystem brings together cybersecurity to protect your valuable assets, specialized software development to build robust standalone applications, AI chatbot development to deliver conversational intelligence, and high-performance web engineering for browser-based operations.
+            </p>
+
+            <div class="metrics-box-grid">
+              <div>
+                <div class="metric-big-num">4.8★</div>
+                <div class="metric-sub-label">Justdial Verified Rating</div>
+              </div>
+              <div>
+                <div class="metric-big-num">100%</div>
+                <div class="metric-sub-label">Tailored Client Solutions</div>
+              </div>
+              <div>
+                <div class="metric-big-num">E2E</div>
+                <div class="metric-sub-label">Full Lifecycle QA & Delivery</div>
+              </div>
+              <div>
+                <div class="metric-big-num">24/7</div>
+                <div class="metric-sub-label">Dedicated Technical Support</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <!-- Official Company Brand Identity -->
+            <div style="position: relative; border: 1px solid rgba(0, 210, 255, 0.3); border-radius: var(--radius-md); overflow: hidden; background: rgba(5, 8, 17, 0.85); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(0, 210, 255, 0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px 28px;">
+              <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies Official Brand Identity" style="max-width: 100%; height: auto; max-height: 220px; object-fit: contain; display: block; mix-blend-mode: screen;">
+              <div style="width: 100%; padding: 14px 18px; background: rgba(10, 16, 32, 0.95); border-top: 1px solid var(--line-color); font-family: var(--font-mono); font-size: 0.78rem; color: #CBD5E1; text-align: center; border-radius: 4px; margin-top: 24px;">
+                Official Identity • Gaint Pro Software Technologies Pvt Ltd
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Pillars -->
+    <section class="services-section interactive-layer" style="padding-top: 0;">
+      <div class="container">
+        
+        <div class="section-label-bar">
+          <div class="tag-cyan">Architectural Pillars</div>
+          <div class="tag-dim">Principles That Guide Every Project</div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;">
+          
+          <div class="service-row" style="cursor: default;">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="tag-cyan" style="margin-bottom: 14px;">Pillar 01</div>
+            <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 14px; text-transform: uppercase;">Domain-Specific Intelligence</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65;">
+              We design software architectures mapped directly to the nuances of your industry—streamlining operational friction and automating repetitive compliance checks.
+            </p>
+          </div>
+
+          <div class="service-row" style="cursor: default;">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="tag-cyan" style="margin-bottom: 14px; color: var(--accent-emerald);">Pillar 02</div>
+            <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 14px; text-transform: uppercase;">Security-First Engineering</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65;">
+              Every module undergoes penetration testing and automated vulnerability analysis to guarantee continuous operational integrity and data protection.
+            </p>
+          </div>
+
+          <div class="service-row" style="cursor: default;">
+            <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+            <div class="tag-cyan" style="margin-bottom: 14px; color: var(--accent-violet);">Pillar 03</div>
+            <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 14px; text-transform: uppercase;">Artificial Intelligence</h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.65;">
+              Integration of intelligent NLP chatbots and custom Large Language Models (LLMs) to unlock 24/7 autonomous support and predictive data processing.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner-flex">
+          <div>
+            &copy; GAINT PRO SOFTWARE TECHNOLOGIES PVT LTD. ALL RIGHTS RESERVED.
+          </div>
+          <div>
+            17.4933° N, 78.3375° E • HAFEEZPET, TELANGANA, INDIA
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

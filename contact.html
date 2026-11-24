@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Gaint Pro Software Technologies Pvt Ltd</title>
+  <meta name="description" content="Get in touch with Gaint Pro Software Technologies Pvt Ltd in Hafeezpet, Hyderabad. Call +91-7842244867 or send an enquiry.">
+
+  <!-- Google Fonts: Editorial Sans + Monospace -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Libraries: Three.js & GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- Full-Screen Interactive WebGL Canvas (Liquid Wave Shader) -->
+  <canvas id="webgl-bg-canvas"></canvas>
+
+  <div class="content-wrapper">
+
+    <!-- Proper Sticky Header -->
+    <header class="site-header">
+      <div class="container">
+        <div class="header-inner">
+          
+          <!-- Official Company Logo -->
+          <a href="index.html" class="brand-logo-link">
+            <img src="assets/official-logo.png" alt="Gaint Pro Software Technologies" class="brand-navbar-logo">
+          </a>
+
+          <ul class="nav-menu" id="nav-menu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+            <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+          </ul>
+
+          <div class="header-actions">
+            <a href="tel:+917842244867" class="btn-tech btn-tech-outline" style="padding: 9px 18px;">
+              <span>Call Us</span>
+            </a>
+            <a href="contact.html" class="btn-tech btn-tech-primary" style="padding: 9px 20px;">
+              <span>Enquire Now</span>
+              <span>&rarr;</span>
+            </a>
+            <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle Menu">&#9776;</button>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero-at">
+      <div class="container">
+        <div class="tag-cyan" style="margin-bottom: 16px;">Dream It, Wish It, Do It</div>
+        <h1 class="page-hero-title">Contact Our Team</h1>
+        <p class="page-hero-desc">
+          Have a project idea, require custom enterprise software, or need career placement consultation? Reach out directly to our engineering leadership.
+        </p>
+      </div>
+    </section>
+
+    <!-- Terminal Inquiry Portal Section -->
+    <section class="services-section interactive-layer">
+      <div class="container">
+        
+        <div class="terminal-card-wrap">
+          <span class="plus-mark plus-tl">+</span><span class="plus-mark plus-tr">+</span>
+          <span class="plus-mark plus-bl">+</span><span class="plus-mark plus-br">+</span>
+
+          <div class="terminal-split">
+            
+            <!-- Office Coordinates & Information -->
+            <div>
+              <div class="tag-cyan" style="margin-bottom: 12px;">Headquarters Coordinates</div>
+              <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 24px; text-transform: uppercase;">
+                Hafeezpet, Hyderabad
+              </h2>
+              
+              <div style="font-family: var(--font-mono); font-size: 0.88rem; color: #CBD5E1; line-height: 1.7; margin-bottom: 32px;">
+                H.NO. 3, 1st Floor, 570/C/A,<br>
+                Subash Chandrabose Nagar, Mathrusri Nagar,<br>
+                New Hafeezpet, Serilingampally, Hyderabad,<br>
+                Telangana - 500049, India
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 16px; font-family: var(--font-mono); font-size: 0.88rem; margin-bottom: 36px;">
+                <div>TELEPHONY: <a href="tel:+917842244867" style="color: var(--accent-cyan); text-decoration: none; font-weight: 700;">+91-7842244867</a></div>
+                <div>TRANSMISSION: <a href="mailto:info@gaintpro.in" style="color: var(--accent-cyan); text-decoration: none; font-weight: 700;">info@gaintpro.in</a></div>
+                <div style="color: #64748B;">SECONDARY: gaintproconsultingservices@gmail.com</div>
+                <div style="color: var(--text-dim);">BUSINESS HOURS: MON - SAT [09:00 - 21:30 IST]</div>
+              </div>
+
+              <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+                <a href="https://maps.google.com/?q=New+Hafeezpet+Serilingampally+Hyderabad" target="_blank" rel="noopener" class="btn-tech btn-tech-outline" style="padding: 10px 20px;">
+                  <span>Get Directions</span>
+                  <span>&rarr;</span>
+                </a>
+                <a href="http://www.justdial.com/dt-28GNCH69IEM" target="_blank" rel="noopener" class="btn-tech btn-tech-outline" style="padding: 10px 20px;">
+                  <span>Justdial Profile</span>
+                  <span>&rarr;</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Terminal Form -->
+            <div>
+              <form id="terminal-inquiry-form">
+                <div class="term-field-group">
+                  <label class="term-label" for="term-name">Full Name *</label>
+                  <input type="text" id="term-name" class="term-input" placeholder="e.g. Rahul Sharma" required>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                  <div class="term-field-group">
+                    <label class="term-label" for="term-phone">Telephone Number *</label>
+                    <input type="tel" id="term-phone" class="term-input" placeholder="+91 98765 43210" required>
+                  </div>
+                  <div class="term-field-group">
+                    <label class="term-label" for="term-email">Email Address</label>
+                    <input type="email" id="term-email" class="term-input" placeholder="rahul@enterprise.com">
+                  </div>
+                </div>
+
+                <div class="term-field-group">
+                  <label class="term-label" for="term-service">System Specification</label>
+                  <select id="term-service" class="term-select">
+                    <option value="Specialized Software">01 / Specialized Software (Niche Workflows)</option>
+                    <option value="CyberSecurity">02 / CyberSecurity & Threat Defense</option>
+                    <option value="AI-ChatBot and AI-Development">03 / AI-ChatBot & AI-Development</option>
+                    <option value="Enterprise Application Development">04 / Enterprise Applications (ERP/CRM)</option>
+                    <option value="IT Staffing & Placement">05 / IT Staffing & Career Placement</option>
+                  </select>
+                </div>
+
+                <div class="term-field-group">
+                  <label class="term-label" for="term-msg">Project Requirements / Message *</label>
+                  <textarea id="term-msg" rows="4" class="term-textarea" placeholder="Enter system requirements or consultation overview..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-tech btn-tech-primary" style="width: 100%; justify-content: center; padding: 14px;">
+                  <span>[ Dispatch Transmission ]</span>
+                  <span>&rarr;</span>
+                </button>
+              </form>
+
+              <div id="terminal-success-msg" style="display: none; margin-top: 16px; padding: 14px; background: rgba(0, 210, 255, 0.1); border: 1px solid var(--accent-cyan); font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-cyan);">
+                &gt; Transmission Acknowledged. Our engineering team will contact you shortly.
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-inner-flex">
+          <div>
+            &copy; GAINT PRO SOFTWARE TECHNOLOGIES PVT LTD. ALL RIGHTS RESERVED.
+          </div>
+          <div>
+            17.4933° N, 78.3375° E • HAFEEZPET, TELANGANA, INDIA
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="three-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
